@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T19:04:03Z",
+ "actualizado": "2026-11-28T20:58:14Z",
  "zona_horaria": "America/Santo_Domingo",
  "competiciones": [
   {
@@ -19,61 +19,6 @@
   }
  ],
  "partidos": [
-  {
-   "id": "usa.1-401933737",
-   "liga": "usa.1",
-   "liga_nombre": "MLS",
-   "color": "#E31B23",
-   "inicio": "2026-11-28T17:30:00Z",
-   "local": {
-    "id": "21300",
-    "nombre": "Charlotte FC",
-    "abrev": "CLT",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/21300.png",
-    "favorito": false
-   },
-   "visitante": {
-    "id": "182",
-    "nombre": "Chicago Fire",
-    "abrev": "CHI",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/182.png",
-    "favorito": true
-   },
-   "estadio": "Bank of America Stadium",
-   "tv": [
-    "Apple TV"
-   ],
-   "estado": "STATUS_SECOND_HALF",
-   "estado_texto": "64'"
-  },
-  {
-   "id": "esp.1-401882793",
-   "liga": "esp.1",
-   "liga_nombre": "LaLiga",
-   "color": "#FF9F1C",
-   "inicio": "2026-11-28T17:30:00Z",
-   "local": {
-    "id": "3751",
-    "nombre": "Elche",
-    "abrev": "ELC",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
-    "favorito": false
-   },
-   "visitante": {
-    "id": "1068",
-    "nombre": "Atlético de Madrid",
-    "abrev": "ATM",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-    "favorito": true
-   },
-   "estadio": "Estadio Martínez Valero",
-   "tv": [
-    "ESPN Deportes",
-    "ESPN+"
-   ],
-   "estado": "STATUS_SECOND_HALF",
-   "estado_texto": "73'"
-  },
   {
    "id": "esp.1-401882789",
    "liga": "esp.1",
@@ -99,8 +44,8 @@
     "ESPN Deportes",
     "ESPN+"
    ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_texto": "Scheduled"
+   "estado": "STATUS_HALFTIME",
+   "estado_texto": "HT"
   },
   {
    "id": "usa.1-401933726",
@@ -291,11 +236,9 @@
     "favorito": false
    },
    "estadio": "SeatGeek Stadium",
-   "tv": [
-    "Apple TV"
-   ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_texto": "Scheduled"
+   "tv": [],
+   "estado": "STATUS_CANCELED",
+   "estado_texto": "Canceled"
   },
   {
    "id": "usa.1-401933735",
@@ -1297,6 +1240,168 @@
    ],
    "estado": "STATUS_SCHEDULED",
    "estado_texto": "TBD"
+  },
+  {
+   "id": "uefa.champions-401915267",
+   "liga": "uefa.champions",
+   "liga_nombre": "Champions League",
+   "color": "#3B5BFF",
+   "inicio": "2027-01-27T20:00:00Z",
+   "local": {
+    "id": "160",
+    "nombre": "PSG",
+    "abrev": "PSG",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
+    "favorito": true
+   },
+   "visitante": {
+    "id": "432",
+    "nombre": "Galatasaray",
+    "abrev": "GAL",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/432.png",
+    "favorito": false
+   },
+   "estadio": "Parc des Princes",
+   "tv": [
+    "Paramount+"
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_texto": "1/27 - 3:00 PM EST"
+  },
+  {
+   "id": "uefa.champions-401915264",
+   "liga": "uefa.champions",
+   "liga_nombre": "Champions League",
+   "color": "#3B5BFF",
+   "inicio": "2027-01-27T20:00:00Z",
+   "local": {
+    "id": "83",
+    "nombre": "Barcelona",
+    "abrev": "BAR",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+    "favorito": true
+   },
+   "visitante": {
+    "id": "2572",
+    "nombre": "Como",
+    "abrev": "COMO",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+    "favorito": false
+   },
+   "estadio": "Spotify Camp Nou",
+   "tv": [
+    "Paramount+"
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_texto": "1/27 - 3:00 PM EST"
+  },
+  {
+   "id": "uefa.champions-401915270",
+   "liga": "uefa.champions",
+   "liga_nombre": "Champions League",
+   "color": "#3B5BFF",
+   "inicio": "2027-01-27T20:00:00Z",
+   "local": {
+    "id": "493",
+    "nombre": "Shakhtar Donetsk",
+    "abrev": "SHK",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/493.png",
+    "favorito": false
+   },
+   "visitante": {
+    "id": "86",
+    "nombre": "Real Madrid",
+    "abrev": "RMA",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+    "favorito": true
+   },
+   "estadio": "Stamford Bridge",
+   "tv": [
+    "Paramount+"
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_texto": "1/27 - 3:00 PM EST"
+  },
+  {
+   "id": "uefa.champions-401915352",
+   "liga": "uefa.champions",
+   "liga_nombre": "Champions League",
+   "color": "#3B5BFF",
+   "inicio": "2027-01-27T20:00:00Z",
+   "local": {
+    "id": "382",
+    "nombre": "Manchester City",
+    "abrev": "MNC",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+    "favorito": true
+   },
+   "visitante": {
+    "id": "2250",
+    "nombre": "Sporting CP",
+    "abrev": "SCP",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
+    "favorito": false
+   },
+   "estadio": "Etihad Stadium",
+   "tv": [
+    "Paramount+"
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_texto": "1/27 - 3:00 PM EST"
+  },
+  {
+   "id": "uefa.champions-401915348",
+   "liga": "uefa.champions",
+   "liga_nombre": "Champions League",
+   "color": "#3B5BFF",
+   "inicio": "2027-01-27T20:00:00Z",
+   "local": {
+    "id": "132",
+    "nombre": "Bayern Múnich",
+    "abrev": "MUN",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+    "favorito": true
+   },
+   "visitante": {
+    "id": "244",
+    "nombre": "Real Betis",
+    "abrev": "BET",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+    "favorito": false
+   },
+   "estadio": "Allianz Arena",
+   "tv": [
+    "Paramount+"
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_texto": "1/27 - 3:00 PM EST"
+  },
+  {
+   "id": "uefa.champions-401915346",
+   "liga": "uefa.champions",
+   "liga_nombre": "Champions League",
+   "color": "#3B5BFF",
+   "inicio": "2027-01-27T20:00:00Z",
+   "local": {
+    "id": "359",
+    "nombre": "Arsenal",
+    "abrev": "ARS",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+    "favorito": true
+   },
+   "visitante": {
+    "id": "21922",
+    "nombre": "Sabah FK",
+    "abrev": "SAB",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/21922.png",
+    "favorito": false
+   },
+   "estadio": "Emirates Stadium",
+   "tv": [
+    "Paramount+"
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_texto": "1/27 - 3:00 PM EST"
   }
  ]
 }
