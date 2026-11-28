@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T16:59:03Z",
+ "actualizado": "2026-11-28T19:04:03Z",
  "zona_horaria": "America/Santo_Domingo",
  "competiciones": [
   {
@@ -43,8 +43,8 @@
    "tv": [
     "Apple TV"
    ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_texto": "Scheduled"
+   "estado": "STATUS_SECOND_HALF",
+   "estado_texto": "64'"
   },
   {
    "id": "esp.1-401882793",
@@ -71,8 +71,8 @@
     "ESPN Deportes",
     "ESPN+"
    ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_texto": "Scheduled"
+   "estado": "STATUS_SECOND_HALF",
+   "estado_texto": "73'"
   },
   {
    "id": "esp.1-401882789",
