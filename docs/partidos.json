@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T01:26:02Z",
+ "actualizado": "2026-11-29T02:59:50Z",
  "zona_horaria": "America/Santo_Domingo",
  "competiciones": [
   {
@@ -43,8 +43,8 @@
    "tv": [
     "Apple TV"
    ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_texto": "Scheduled"
+   "estado": "STATUS_SECOND_HALF",
+   "estado_texto": "59'"
   },
   {
    "id": "esp.1-401882794",
