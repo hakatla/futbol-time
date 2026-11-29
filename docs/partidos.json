@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T22:55:16Z",
+ "actualizado": "2026-11-29T01:26:02Z",
  "zona_horaria": "America/Santo_Domingo",
  "competiciones": [
   {
@@ -19,34 +19,6 @@
   }
  ],
  "partidos": [
-  {
-   "id": "esp.1-401882789",
-   "liga": "esp.1",
-   "liga_nombre": "LaLiga",
-   "color": "#FF9F1C",
-   "inicio": "2026-11-28T20:00:00Z",
-   "local": {
-    "id": "86",
-    "nombre": "Real Madrid",
-    "abrev": "RMA",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-    "favorito": true
-   },
-   "visitante": {
-    "id": "96",
-    "nombre": "Alavés",
-    "abrev": "ALA",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-    "favorito": false
-   },
-   "estadio": "Santiago Bernabéu",
-   "tv": [
-    "ESPN Deportes",
-    "ESPN+"
-   ],
-   "estado": "STATUS_FULL_TIME",
-   "estado_texto": "FT"
-  },
   {
    "id": "usa.1-401933726",
    "liga": "usa.1",
@@ -621,33 +593,6 @@
    "estado_texto": "TBD"
   },
   {
-   "id": "esp.1-401882763",
-   "liga": "esp.1",
-   "liga_nombre": "LaLiga",
-   "color": "#FF9F1C",
-   "inicio": "2026-12-20T20:00:00Z",
-   "local": {
-    "id": "90",
-    "nombre": "Deportivo",
-    "abrev": "DEP",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-    "favorito": false
-   },
-   "visitante": {
-    "id": "86",
-    "nombre": "Real Madrid",
-    "abrev": "RMA",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-    "favorito": true
-   },
-   "estadio": "Riazor",
-   "tv": [
-    "ESPN+"
-   ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_texto": "TBD"
-  },
-  {
    "id": "esp.1-401882764",
    "liga": "esp.1",
    "liga_nombre": "LaLiga",
@@ -668,6 +613,33 @@
     "favorito": true
    },
    "estadio": "Balaidos",
+   "tv": [
+    "ESPN+"
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_texto": "TBD"
+  },
+  {
+   "id": "esp.1-401882763",
+   "liga": "esp.1",
+   "liga_nombre": "LaLiga",
+   "color": "#FF9F1C",
+   "inicio": "2026-12-20T20:00:00Z",
+   "local": {
+    "id": "90",
+    "nombre": "Deportivo",
+    "abrev": "DEP",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+    "favorito": false
+   },
+   "visitante": {
+    "id": "86",
+    "nombre": "Real Madrid",
+    "abrev": "RMA",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+    "favorito": true
+   },
+   "estadio": "Riazor",
    "tv": [
     "ESPN+"
    ],
