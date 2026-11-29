@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T02:59:50Z",
+ "actualizado": "2026-11-29T05:17:19Z",
  "zona_horaria": "America/Santo_Domingo",
  "competiciones": [
   {
@@ -19,33 +19,6 @@
   }
  ],
  "partidos": [
-  {
-   "id": "usa.1-401933726",
-   "liga": "usa.1",
-   "liga_nombre": "MLS",
-   "color": "#E31B23",
-   "inicio": "2026-11-29T01:30:00Z",
-   "local": {
-    "id": "18966",
-    "nombre": "LAFC",
-    "abrev": "LAFC",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/18966.png",
-    "favorito": true
-   },
-   "visitante": {
-    "id": "21812",
-    "nombre": "St. Louis CITY SC",
-    "abrev": "STL",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/21812.png",
-    "favorito": false
-   },
-   "estadio": "BMO Stadium",
-   "tv": [
-    "Apple TV"
-   ],
-   "estado": "STATUS_SECOND_HALF",
-   "estado_texto": "59'"
-  },
   {
    "id": "esp.1-401882794",
    "liga": "esp.1",
