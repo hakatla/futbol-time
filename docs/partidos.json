@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T15:20:36Z",
+ "actualizado": "2026-11-30T17:15:38Z",
  "zona_horaria": "America/Santo_Domingo",
  "competiciones": [
   {
@@ -178,6 +178,7 @@
    },
    "estadio": "Estadio de la Cerámica",
    "tv": [
+    "ESPN Deportes",
     "ESPN+"
    ],
    "estado": "STATUS_SCHEDULED",
@@ -205,6 +206,7 @@
    },
    "estadio": "Spotify Camp Nou",
    "tv": [
+    "ESPN Deportes",
     "ESPN+"
    ],
    "estado": "STATUS_SCHEDULED",
@@ -396,6 +398,7 @@
    },
    "estadio": "La Rosaleda",
    "tv": [
+    "ESPN Deportes",
     "ESPN+"
    ],
    "estado": "STATUS_SCHEDULED",
@@ -423,6 +426,7 @@
    },
    "estadio": "Riyadh Air Metropolitano",
    "tv": [
+    "ESPN Deportes",
     "ESPN+"
    ],
    "estado": "STATUS_SCHEDULED",
@@ -450,6 +454,7 @@
    },
    "estadio": "Reale Arena",
    "tv": [
+    "ESPN Deportes",
     "ESPN+"
    ],
    "estado": "STATUS_SCHEDULED",
@@ -477,6 +482,7 @@
    },
    "estadio": "Santiago Bernabéu",
    "tv": [
+    "ESPN Deportes",
     "ESPN+"
    ],
    "estado": "STATUS_SCHEDULED",
