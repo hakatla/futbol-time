@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T22:58:25Z",
+ "actualizado": "2026-11-30T01:32:13Z",
  "zona_horaria": "America/Santo_Domingo",
  "competiciones": [
   {
@@ -19,34 +19,6 @@
   }
  ],
  "partidos": [
-  {
-   "id": "esp.1-401882788",
-   "liga": "esp.1",
-   "liga_nombre": "LaLiga",
-   "color": "#FF9F1C",
-   "inicio": "2026-11-29T20:00:00Z",
-   "local": {
-    "id": "89",
-    "nombre": "Real Sociedad",
-    "abrev": "RSO",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-    "favorito": true
-   },
-   "visitante": {
-    "id": "243",
-    "nombre": "Sevilla",
-    "abrev": "SEV",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
-    "favorito": false
-   },
-   "estadio": "Reale Arena",
-   "tv": [
-    "ESPN Deportes",
-    "ESPN+"
-   ],
-   "estado": "STATUS_FULL_TIME",
-   "estado_texto": "FT"
-  },
   {
    "id": "esp.1-401882698",
    "liga": "esp.1",
