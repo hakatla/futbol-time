@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T16:29:45Z",
+ "actualizado": "2026-12-02T20:07:21Z",
  "zona_horaria": "America/Santo_Domingo",
  "competiciones": [
   {
@@ -45,8 +45,8 @@
     "ESPN Deportes",
     "ESPN+"
    ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_texto": "Scheduled"
+   "estado": "STATUS_FULL_TIME",
+   "estado_texto": "FT"
   },
   {
    "id": "esp.1-401882700",
@@ -76,56 +76,6 @@
    ],
    "estado": "STATUS_SCHEDULED",
    "estado_texto": "Scheduled"
-  },
-  {
-   "id": "usa.1-401933720",
-   "liga": "usa.1",
-   "liga_nombre": "MLS",
-   "color": "#E31B23",
-   "inicio": "2026-12-03T00:30:00Z",
-   "local": {
-    "id": "20232",
-    "nombre": "Inter Miami",
-    "abrev": "MIA",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/20232.png",
-    "favorito": true
-   },
-   "visitante": {
-    "id": "183",
-    "nombre": "Columbus Crew",
-    "abrev": "CLB",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/183.png",
-    "favorito": false
-   },
-   "estadio": "Nu Stadium",
-   "tv": [],
-   "estado": "STATUS_CANCELED",
-   "estado_texto": "Canceled"
-  },
-  {
-   "id": "usa.1-401933718",
-   "liga": "usa.1",
-   "liga_nombre": "MLS",
-   "color": "#E31B23",
-   "inicio": "2026-12-03T01:00:00Z",
-   "local": {
-    "id": "182",
-    "nombre": "Chicago Fire",
-    "abrev": "CHI",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/182.png",
-    "favorito": true
-   },
-   "visitante": {
-    "id": "21300",
-    "nombre": "Charlotte FC",
-    "abrev": "CLT",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/21300.png",
-    "favorito": false
-   },
-   "estadio": "SeatGeek Stadium",
-   "tv": [],
-   "estado": "STATUS_CANCELED",
-   "estado_texto": "Canceled"
   },
   {
    "id": "usa.1-401933735",
@@ -1295,6 +1245,114 @@
    ],
    "estado": "STATUS_SCHEDULED",
    "estado_texto": "1/27 - 3:00 PM EST"
+  },
+  {
+   "id": "esp.1-401882713",
+   "liga": "esp.1",
+   "liga_nombre": "LaLiga",
+   "color": "#FF9F1C",
+   "inicio": "2027-01-31T20:00:00Z",
+   "local": {
+    "id": "83",
+    "nombre": "Barcelona",
+    "abrev": "BAR",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+    "favorito": true
+   },
+   "visitante": {
+    "id": "94",
+    "nombre": "Valencia",
+    "abrev": "VAL",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+    "favorito": false
+   },
+   "estadio": "Spotify Camp Nou",
+   "tv": [
+    "ESPN+"
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_texto": "TBD"
+  },
+  {
+   "id": "esp.1-401882709",
+   "liga": "esp.1",
+   "liga_nombre": "LaLiga",
+   "color": "#FF9F1C",
+   "inicio": "2027-01-31T20:00:00Z",
+   "local": {
+    "id": "101",
+    "nombre": "Rayo Vallecano",
+    "abrev": "RAY",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+    "favorito": false
+   },
+   "visitante": {
+    "id": "86",
+    "nombre": "Real Madrid",
+    "abrev": "RMA",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+    "favorito": true
+   },
+   "estadio": "Estadio de Vallecas",
+   "tv": [
+    "ESPN+"
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_texto": "TBD"
+  },
+  {
+   "id": "esp.1-401882712",
+   "liga": "esp.1",
+   "liga_nombre": "LaLiga",
+   "color": "#FF9F1C",
+   "inicio": "2027-01-31T20:00:00Z",
+   "local": {
+    "id": "1538",
+    "nombre": "Levante",
+    "abrev": "LEV",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+    "favorito": false
+   },
+   "visitante": {
+    "id": "89",
+    "nombre": "Real Sociedad",
+    "abrev": "RSO",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+    "favorito": true
+   },
+   "estadio": "Estadi Ciutat de València",
+   "tv": [
+    "ESPN+"
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_texto": "TBD"
+  },
+  {
+   "id": "esp.1-401882716",
+   "liga": "esp.1",
+   "liga_nombre": "LaLiga",
+   "color": "#FF9F1C",
+   "inicio": "2027-01-31T20:00:00Z",
+   "local": {
+    "id": "1068",
+    "nombre": "Atlético de Madrid",
+    "abrev": "ATM",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+    "favorito": true
+   },
+   "visitante": {
+    "id": "88",
+    "nombre": "Espanyol",
+    "abrev": "ESP",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+    "favorito": false
+   },
+   "estadio": "Riyadh Air Metropolitano",
+   "tv": [
+    "ESPN+"
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_texto": "TBD"
   }
  ]
 }
