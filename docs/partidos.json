@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T20:07:21Z",
+ "actualizado": "2026-12-02T22:07:32Z",
  "zona_horaria": "America/Santo_Domingo",
  "competiciones": [
   {
@@ -19,35 +19,6 @@
   }
  ],
  "partidos": [
-  {
-   "id": "esp.1-401882698",
-   "liga": "esp.1",
-   "liga_nombre": "LaLiga",
-   "color": "#FF9F1C",
-   "inicio": "2026-12-02T18:00:00Z",
-   "local": {
-    "id": "89",
-    "nombre": "Real Sociedad",
-    "abrev": "RSO",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-    "favorito": true
-   },
-   "visitante": {
-    "id": "86",
-    "nombre": "Real Madrid",
-    "abrev": "RMA",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-    "favorito": true
-   },
-   "estadio": "Reale Arena",
-   "tv": [
-    "ESPN2",
-    "ESPN Deportes",
-    "ESPN+"
-   ],
-   "estado": "STATUS_FULL_TIME",
-   "estado_texto": "FT"
-  },
   {
    "id": "esp.1-401882700",
    "liga": "esp.1",
@@ -74,8 +45,8 @@
     "ESPN Deportes",
     "ESPN+"
    ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_texto": "Scheduled"
+   "estado": "STATUS_SECOND_HALF",
+   "estado_texto": "76'"
   },
   {
    "id": "usa.1-401933735",
