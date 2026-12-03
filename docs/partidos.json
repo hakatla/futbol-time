@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T22:07:32Z",
+ "actualizado": "2026-12-03T00:06:30Z",
  "zona_horaria": "America/Santo_Domingo",
  "competiciones": [
   {
@@ -19,35 +19,6 @@
   }
  ],
  "partidos": [
-  {
-   "id": "esp.1-401882700",
-   "liga": "esp.1",
-   "liga_nombre": "LaLiga",
-   "color": "#FF9F1C",
-   "inicio": "2026-12-02T20:30:00Z",
-   "local": {
-    "id": "83",
-    "nombre": "Barcelona",
-    "abrev": "BAR",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-    "favorito": true
-   },
-   "visitante": {
-    "id": "1068",
-    "nombre": "Atlético de Madrid",
-    "abrev": "ATM",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-    "favorito": true
-   },
-   "estadio": "Spotify Camp Nou",
-   "tv": [
-    "ESPN2",
-    "ESPN Deportes",
-    "ESPN+"
-   ],
-   "estado": "STATUS_SECOND_HALF",
-   "estado_texto": "76'"
-  },
   {
    "id": "usa.1-401933735",
    "liga": "usa.1",
