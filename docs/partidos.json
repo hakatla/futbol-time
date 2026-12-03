@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-03T02:36:40Z",
+ "actualizado": "2026-12-03T06:34:40Z",
  "zona_horaria": "America/Santo_Domingo",
  "competiciones": [
   {
@@ -19,33 +19,6 @@
   }
  ],
  "partidos": [
-  {
-   "id": "usa.1-401933735",
-   "liga": "usa.1",
-   "liga_nombre": "MLS",
-   "color": "#E31B23",
-   "inicio": "2026-12-03T01:30:00Z",
-   "local": {
-    "id": "21812",
-    "nombre": "St. Louis CITY SC",
-    "abrev": "STL",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/21812.png",
-    "favorito": false
-   },
-   "visitante": {
-    "id": "18966",
-    "nombre": "LAFC",
-    "abrev": "LAFC",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/18966.png",
-    "favorito": true
-   },
-   "estadio": "Energizer Park",
-   "tv": [
-    "Apple TV"
-   ],
-   "estado": "STATUS_HALFTIME",
-   "estado_texto": "HT"
-  },
   {
    "id": "esp.1-401882777",
    "liga": "esp.1",
