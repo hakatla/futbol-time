@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T19:06:19Z",
+ "actualizado": "2026-12-05T20:59:04Z",
  "zona_horaria": "America/Santo_Domingo",
  "competiciones": [
   {
@@ -19,34 +19,6 @@
   }
  ],
  "partidos": [
-  {
-   "id": "esp.1-401882777",
-   "liga": "esp.1",
-   "liga_nombre": "LaLiga",
-   "color": "#FF9F1C",
-   "inicio": "2026-12-05T17:30:00Z",
-   "local": {
-    "id": "102",
-    "nombre": "Villarreal",
-    "abrev": "VIL",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
-    "favorito": false
-   },
-   "visitante": {
-    "id": "89",
-    "nombre": "Real Sociedad",
-    "abrev": "RSO",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-    "favorito": true
-   },
-   "estadio": "Estadio de la Cerámica",
-   "tv": [
-    "ESPN Deportes",
-    "ESPN+"
-   ],
-   "estado": "STATUS_IN_PROGRESS",
-   "estado_texto": "80'"
-  },
   {
    "id": "esp.1-401882783",
    "liga": "esp.1",
@@ -72,8 +44,8 @@
     "ESPN Deportes",
     "ESPN+"
    ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_texto": "Scheduled"
+   "estado": "STATUS_HALFTIME",
+   "estado_texto": "HT"
   },
   {
    "id": "esp.1-401882785",
