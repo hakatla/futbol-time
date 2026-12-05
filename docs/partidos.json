@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T20:59:04Z",
+ "actualizado": "2026-12-05T22:55:55Z",
  "zona_horaria": "America/Santo_Domingo",
  "competiciones": [
   {
@@ -44,8 +44,8 @@
     "ESPN Deportes",
     "ESPN+"
    ],
-   "estado": "STATUS_HALFTIME",
-   "estado_texto": "HT"
+   "estado": "STATUS_FULL_TIME",
+   "estado_texto": "FT"
   },
   {
    "id": "esp.1-401882785",
