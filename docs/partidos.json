@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T21:00:11Z",
+ "actualizado": "2026-12-06T22:57:25Z",
  "zona_horaria": "America/Santo_Domingo",
  "competiciones": [
   {
@@ -44,8 +44,8 @@
     "ESPN Deportes",
     "ESPN+"
    ],
-   "estado": "STATUS_HALFTIME",
-   "estado_texto": "HT"
+   "estado": "STATUS_FULL_TIME",
+   "estado_texto": "FT"
   },
   {
    "id": "uefa.champions-401915286",
