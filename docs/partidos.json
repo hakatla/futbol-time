@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T16:59:16Z",
+ "actualizado": "2026-12-06T19:05:55Z",
  "zona_horaria": "America/Santo_Domingo",
  "competiciones": [
   {
@@ -19,34 +19,6 @@
   }
  ],
  "partidos": [
-  {
-   "id": "esp.1-401882785",
-   "liga": "esp.1",
-   "liga_nombre": "LaLiga",
-   "color": "#FF9F1C",
-   "inicio": "2026-12-06T15:15:00Z",
-   "local": {
-    "id": "93",
-    "nombre": "Athletic Club",
-    "abrev": "ATH",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-    "favorito": false
-   },
-   "visitante": {
-    "id": "86",
-    "nombre": "Real Madrid",
-    "abrev": "RMA",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-    "favorito": true
-   },
-   "estadio": "San Mamés",
-   "tv": [
-    "ESPN Deportes",
-    "ESPN+"
-   ],
-   "estado": "STATUS_IN_PROGRESS",
-   "estado_texto": "82'"
-  },
   {
    "id": "esp.1-401882784",
    "liga": "esp.1",
