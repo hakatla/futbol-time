@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T03:12:14Z",
+ "actualizado": "2026-12-07T15:21:32Z",
  "zona_horaria": "America/Santo_Domingo",
  "competiciones": [
   {
@@ -261,6 +261,7 @@
    },
    "estadio": "Spotify Camp Nou",
    "tv": [
+    "ESPN Deportes",
     "ESPN+"
    ],
    "estado": "STATUS_SCHEDULED",
@@ -288,6 +289,7 @@
    },
    "estadio": "Balaidos",
    "tv": [
+    "ESPN Deportes",
     "ESPN+"
    ],
    "estado": "STATUS_SCHEDULED",
@@ -315,6 +317,7 @@
    },
    "estadio": "Riazor",
    "tv": [
+    "ESPN Deportes",
     "ESPN+"
    ],
    "estado": "STATUS_SCHEDULED",
