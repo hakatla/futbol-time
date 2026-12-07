@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T22:57:25Z",
+ "actualizado": "2026-12-07T01:29:11Z",
  "zona_horaria": "America/Santo_Domingo",
  "competiciones": [
   {
@@ -19,34 +19,6 @@
   }
  ],
  "partidos": [
-  {
-   "id": "esp.1-401882784",
-   "liga": "esp.1",
-   "liga_nombre": "LaLiga",
-   "color": "#FF9F1C",
-   "inicio": "2026-12-06T20:00:00Z",
-   "local": {
-    "id": "1068",
-    "nombre": "Atlético de Madrid",
-    "abrev": "ATM",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-    "favorito": true
-   },
-   "visitante": {
-    "id": "244",
-    "nombre": "Real Betis",
-    "abrev": "BET",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
-    "favorito": false
-   },
-   "estadio": "Riyadh Air Metropolitano",
-   "tv": [
-    "ESPN Deportes",
-    "ESPN+"
-   ],
-   "estado": "STATUS_FULL_TIME",
-   "estado_texto": "FT"
-  },
   {
    "id": "uefa.champions-401915286",
    "liga": "uefa.champions",
