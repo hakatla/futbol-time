@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T04:47:36Z",
+ "actualizado": "2026-12-09T20:58:29Z",
  "zona_horaria": "America/Santo_Domingo",
  "competiciones": [
   {
@@ -43,8 +43,8 @@
    "tv": [
     "Paramount+"
    ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_texto": "Scheduled"
+   "estado": "STATUS_HALFTIME",
+   "estado_texto": "HT"
   },
   {
    "id": "esp.1-401882770",
