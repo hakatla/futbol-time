@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T18:26:30Z",
+ "actualizado": "2026-12-09T04:47:36Z",
  "zona_horaria": "America/Santo_Domingo",
  "competiciones": [
   {
@@ -19,87 +19,6 @@
   }
  ],
  "partidos": [
-  {
-   "id": "uefa.champions-401915286",
-   "liga": "uefa.champions",
-   "liga_nombre": "Champions League",
-   "color": "#3B5BFF",
-   "inicio": "2026-12-08T20:00:00Z",
-   "local": {
-    "id": "362",
-    "nombre": "Aston Villa",
-    "abrev": "AVL",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-    "favorito": false
-   },
-   "visitante": {
-    "id": "160",
-    "nombre": "PSG",
-    "abrev": "PSG",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
-    "favorito": true
-   },
-   "estadio": "Villa Park",
-   "tv": [
-    "Paramount+"
-   ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_texto": "Scheduled"
-  },
-  {
-   "id": "uefa.champions-401915285",
-   "liga": "uefa.champions",
-   "liga_nombre": "Champions League",
-   "color": "#3B5BFF",
-   "inicio": "2026-12-08T20:00:00Z",
-   "local": {
-    "id": "83",
-    "nombre": "Barcelona",
-    "abrev": "BAR",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-    "favorito": true
-   },
-   "visitante": {
-    "id": "382",
-    "nombre": "Manchester City",
-    "abrev": "MNC",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-    "favorito": true
-   },
-   "estadio": "Spotify Camp Nou",
-   "tv": [
-    "Paramount+"
-   ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_texto": "Scheduled"
-  },
-  {
-   "id": "uefa.champions-401915284",
-   "liga": "uefa.champions",
-   "liga_nombre": "Champions League",
-   "color": "#3B5BFF",
-   "inicio": "2026-12-08T20:00:00Z",
-   "local": {
-    "id": "132",
-    "nombre": "Bayern Múnich",
-    "abrev": "MUN",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
-    "favorito": true
-   },
-   "visitante": {
-    "id": "494",
-    "nombre": "Slavia Prague",
-    "abrev": "SLP",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/494.png",
-    "favorito": false
-   },
-   "estadio": "Allianz Arena",
-   "tv": [
-    "Paramount+"
-   ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_texto": "Scheduled"
-  },
   {
    "id": "uefa.champions-401915367",
    "liga": "uefa.champions",
