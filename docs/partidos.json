@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T20:58:29Z",
+ "actualizado": "2026-12-10T10:24:47Z",
  "zona_horaria": "America/Santo_Domingo",
  "competiciones": [
   {
@@ -19,33 +19,6 @@
   }
  ],
  "partidos": [
-  {
-   "id": "uefa.champions-401915367",
-   "liga": "uefa.champions",
-   "liga_nombre": "Champions League",
-   "color": "#3B5BFF",
-   "inicio": "2026-12-09T20:00:00Z",
-   "local": {
-    "id": "359",
-    "nombre": "Arsenal",
-    "abrev": "ARS",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
-    "favorito": true
-   },
-   "visitante": {
-    "id": "86",
-    "nombre": "Real Madrid",
-    "abrev": "RMA",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-    "favorito": true
-   },
-   "estadio": "Emirates Stadium",
-   "tv": [
-    "Paramount+"
-   ],
-   "estado": "STATUS_HALFTIME",
-   "estado_texto": "HT"
-  },
   {
    "id": "esp.1-401882770",
    "liga": "esp.1",
