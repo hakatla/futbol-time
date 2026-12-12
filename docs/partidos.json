@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T23:30:51Z",
+ "actualizado": "2026-12-12T14:48:22Z",
  "zona_horaria": "America/Santo_Domingo",
  "competiciones": [
   {
@@ -240,7 +240,7 @@
     "ESPN+"
    ],
    "estado": "STATUS_SCHEDULED",
-   "estado_texto": "1/2 - 8:00 AM EST"
+   "estado_texto": "Scheduled"
   },
   {
    "id": "esp.1-401882748",
@@ -267,7 +267,7 @@
     "ESPN+"
    ],
    "estado": "STATUS_SCHEDULED",
-   "estado_texto": "1/2 - 12:30 PM EST"
+   "estado_texto": "Scheduled"
   },
   {
    "id": "esp.1-401882754",
@@ -294,7 +294,7 @@
     "ESPN+"
    ],
    "estado": "STATUS_SCHEDULED",
-   "estado_texto": "1/2 - 3:00 PM EST"
+   "estado_texto": "Scheduled"
   },
   {
    "id": "esp.1-401882749",
