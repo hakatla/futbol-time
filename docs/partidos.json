@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T06:26:01Z",
+ "actualizado": "2026-12-13T23:48:06Z",
  "zona_horaria": "America/Santo_Domingo",
  "competiciones": [
   {
@@ -19,90 +19,6 @@
   }
  ],
  "partidos": [
-  {
-   "id": "esp.1-401882776",
-   "liga": "esp.1",
-   "liga_nombre": "LaLiga",
-   "color": "#FF9F1C",
-   "inicio": "2026-12-13T13:00:00Z",
-   "local": {
-    "id": "1068",
-    "nombre": "Atlético de Madrid",
-    "abrev": "ATM",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-    "favorito": true
-   },
-   "visitante": {
-    "id": "94",
-    "nombre": "Valencia",
-    "abrev": "VAL",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-    "favorito": false
-   },
-   "estadio": "Riyadh Air Metropolitano",
-   "tv": [
-    "ESPN Deportes",
-    "ESPN+"
-   ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_texto": "Scheduled"
-  },
-  {
-   "id": "esp.1-401882768",
-   "liga": "esp.1",
-   "liga_nombre": "LaLiga",
-   "color": "#FF9F1C",
-   "inicio": "2026-12-13T17:30:00Z",
-   "local": {
-    "id": "89",
-    "nombre": "Real Sociedad",
-    "abrev": "RSO",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-    "favorito": true
-   },
-   "visitante": {
-    "id": "2922",
-    "nombre": "Getafe",
-    "abrev": "GET",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-    "favorito": false
-   },
-   "estadio": "Reale Arena",
-   "tv": [
-    "ESPN Deportes",
-    "ESPN+"
-   ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_texto": "Scheduled"
-  },
-  {
-   "id": "esp.1-401882769",
-   "liga": "esp.1",
-   "liga_nombre": "LaLiga",
-   "color": "#FF9F1C",
-   "inicio": "2026-12-13T20:00:00Z",
-   "local": {
-    "id": "86",
-    "nombre": "Real Madrid",
-    "abrev": "RMA",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-    "favorito": true
-   },
-   "visitante": {
-    "id": "97",
-    "nombre": "Osasuna",
-    "abrev": "OSA",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-    "favorito": false
-   },
-   "estadio": "Santiago Bernabéu",
-   "tv": [
-    "ESPN Deportes",
-    "ESPN+"
-   ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_texto": "Scheduled"
-  },
   {
    "id": "esp.1-401882762",
    "liga": "esp.1",
