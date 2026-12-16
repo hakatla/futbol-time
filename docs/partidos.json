@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-15T11:26:52Z",
+ "actualizado": "2026-12-16T05:56:58Z",
  "zona_horaria": "America/Santo_Domingo",
  "competiciones": [
   {
@@ -125,6 +125,7 @@
    },
    "estadio": "Estadio de Vallecas",
    "tv": [
+    "ESPN Deportes",
     "ESPN+"
    ],
    "estado": "STATUS_SCHEDULED",
@@ -206,6 +207,7 @@
    },
    "estadio": "Santiago Bernabéu",
    "tv": [
+    "ESPN Deportes",
     "ESPN+"
    ],
    "estado": "STATUS_SCHEDULED",
