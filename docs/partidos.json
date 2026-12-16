@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T05:56:58Z",
+ "actualizado": "2026-12-16T17:14:29Z",
  "zona_horaria": "America/Santo_Domingo",
  "competiciones": [
   {
@@ -214,6 +214,87 @@
    "estado_texto": "Scheduled"
   },
   {
+   "id": "esp.1-401882744",
+   "liga": "esp.1",
+   "liga_nombre": "LaLiga",
+   "color": "#FF9F1C",
+   "inicio": "2027-01-09T13:00:00Z",
+   "local": {
+    "id": "1068",
+    "nombre": "Atlético de Madrid",
+    "abrev": "ATM",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+    "favorito": true
+   },
+   "visitante": {
+    "id": "87",
+    "nombre": "Racing Santander",
+    "abrev": "RAC",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+    "favorito": false
+   },
+   "estadio": "Riyadh Air Metropolitano",
+   "tv": [
+    "ESPN+"
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_texto": "1/9 - 8:00 AM EST"
+  },
+  {
+   "id": "esp.1-401882739",
+   "liga": "esp.1",
+   "liga_nombre": "LaLiga",
+   "color": "#FF9F1C",
+   "inicio": "2027-01-09T20:00:00Z",
+   "local": {
+    "id": "86",
+    "nombre": "Real Madrid",
+    "abrev": "RMA",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+    "favorito": true
+   },
+   "visitante": {
+    "id": "1538",
+    "nombre": "Levante",
+    "abrev": "LEV",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+    "favorito": false
+   },
+   "estadio": "Santiago Bernabéu",
+   "tv": [
+    "ESPN+"
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_texto": "1/9 - 3:00 PM EST"
+  },
+  {
+   "id": "esp.1-401882746",
+   "liga": "esp.1",
+   "liga_nombre": "LaLiga",
+   "color": "#FF9F1C",
+   "inicio": "2027-01-10T13:00:00Z",
+   "local": {
+    "id": "96",
+    "nombre": "Alavés",
+    "abrev": "ALA",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+    "favorito": false
+   },
+   "visitante": {
+    "id": "89",
+    "nombre": "Real Sociedad",
+    "abrev": "RSO",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+    "favorito": true
+   },
+   "estadio": "Mendizorrotza",
+   "tv": [
+    "ESPN+"
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_texto": "1/10 - 8:00 AM EST"
+  },
+  {
    "id": "esp.1-401882740",
    "liga": "esp.1",
    "liga_nombre": "LaLiga",
@@ -238,88 +319,7 @@
     "ESPN+"
    ],
    "estado": "STATUS_SCHEDULED",
-   "estado_texto": "TBD"
-  },
-  {
-   "id": "esp.1-401882739",
-   "liga": "esp.1",
-   "liga_nombre": "LaLiga",
-   "color": "#FF9F1C",
-   "inicio": "2027-01-10T20:00:00Z",
-   "local": {
-    "id": "86",
-    "nombre": "Real Madrid",
-    "abrev": "RMA",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-    "favorito": true
-   },
-   "visitante": {
-    "id": "1538",
-    "nombre": "Levante",
-    "abrev": "LEV",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
-    "favorito": false
-   },
-   "estadio": "Santiago Bernabéu",
-   "tv": [
-    "ESPN+"
-   ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_texto": "TBD"
-  },
-  {
-   "id": "esp.1-401882746",
-   "liga": "esp.1",
-   "liga_nombre": "LaLiga",
-   "color": "#FF9F1C",
-   "inicio": "2027-01-10T20:00:00Z",
-   "local": {
-    "id": "96",
-    "nombre": "Alavés",
-    "abrev": "ALA",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
-    "favorito": false
-   },
-   "visitante": {
-    "id": "89",
-    "nombre": "Real Sociedad",
-    "abrev": "RSO",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-    "favorito": true
-   },
-   "estadio": "Mendizorrotza",
-   "tv": [
-    "ESPN+"
-   ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_texto": "TBD"
-  },
-  {
-   "id": "esp.1-401882744",
-   "liga": "esp.1",
-   "liga_nombre": "LaLiga",
-   "color": "#FF9F1C",
-   "inicio": "2027-01-10T20:00:00Z",
-   "local": {
-    "id": "1068",
-    "nombre": "Atlético de Madrid",
-    "abrev": "ATM",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-    "favorito": true
-   },
-   "visitante": {
-    "id": "87",
-    "nombre": "Racing Santander",
-    "abrev": "RAC",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
-    "favorito": false
-   },
-   "estadio": "Riyadh Air Metropolitano",
-   "tv": [
-    "ESPN+"
-   ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_texto": "TBD"
+   "estado_texto": "1/10 - 3:00 PM EST"
   },
   {
    "id": "esp.1-401882733",
