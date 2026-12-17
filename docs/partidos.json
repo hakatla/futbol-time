@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T17:14:29Z",
+ "actualizado": "2026-12-17T00:04:57Z",
  "zona_horaria": "America/Santo_Domingo",
  "competiciones": [
   {
@@ -936,6 +936,114 @@
     "favorito": false
    },
    "estadio": "Riyadh Air Metropolitano",
+   "tv": [
+    "ESPN+"
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_texto": "TBD"
+  },
+  {
+   "id": "esp.1-401882687",
+   "liga": "esp.1",
+   "liga_nombre": "LaLiga",
+   "color": "#FF9F1C",
+   "inicio": "2027-02-14T20:00:00Z",
+   "local": {
+    "id": "102",
+    "nombre": "Villarreal",
+    "abrev": "VIL",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+    "favorito": false
+   },
+   "visitante": {
+    "id": "83",
+    "nombre": "Barcelona",
+    "abrev": "BAR",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+    "favorito": true
+   },
+   "estadio": "Estadio de la Cerámica",
+   "tv": [
+    "ESPN+"
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_texto": "TBD"
+  },
+  {
+   "id": "esp.1-401882691",
+   "liga": "esp.1",
+   "liga_nombre": "LaLiga",
+   "color": "#FF9F1C",
+   "inicio": "2027-02-14T20:00:00Z",
+   "local": {
+    "id": "86",
+    "nombre": "Real Madrid",
+    "abrev": "RMA",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+    "favorito": true
+   },
+   "visitante": {
+    "id": "93",
+    "nombre": "Athletic Club",
+    "abrev": "ATH",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+    "favorito": false
+   },
+   "estadio": "Santiago Bernabéu",
+   "tv": [
+    "ESPN+"
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_texto": "TBD"
+  },
+  {
+   "id": "esp.1-401882690",
+   "liga": "esp.1",
+   "liga_nombre": "LaLiga",
+   "color": "#FF9F1C",
+   "inicio": "2027-02-14T20:00:00Z",
+   "local": {
+    "id": "89",
+    "nombre": "Real Sociedad",
+    "abrev": "RSO",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+    "favorito": true
+   },
+   "visitante": {
+    "id": "244",
+    "nombre": "Real Betis",
+    "abrev": "BET",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/244.png",
+    "favorito": false
+   },
+   "estadio": "Reale Arena",
+   "tv": [
+    "ESPN+"
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_texto": "TBD"
+  },
+  {
+   "id": "esp.1-401882693",
+   "liga": "esp.1",
+   "liga_nombre": "LaLiga",
+   "color": "#FF9F1C",
+   "inicio": "2027-02-14T20:00:00Z",
+   "local": {
+    "id": "97",
+    "nombre": "Osasuna",
+    "abrev": "OSA",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+    "favorito": false
+   },
+   "visitante": {
+    "id": "1068",
+    "nombre": "Atlético de Madrid",
+    "abrev": "ATM",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+    "favorito": true
+   },
+   "estadio": "El Sadar",
    "tv": [
     "ESPN+"
    ],
