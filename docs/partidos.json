@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T21:18:38Z",
+ "actualizado": "2026-12-20T00:57:49Z",
  "zona_horaria": "America/Santo_Domingo",
  "competiciones": [
   {
@@ -19,34 +19,6 @@
   }
  ],
  "partidos": [
-  {
-   "id": "esp.1-401882762",
-   "liga": "esp.1",
-   "liga_nombre": "LaLiga",
-   "color": "#FF9F1C",
-   "inicio": "2026-12-19T20:00:00Z",
-   "local": {
-    "id": "83",
-    "nombre": "Barcelona",
-    "abrev": "BAR",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-    "favorito": true
-   },
-   "visitante": {
-    "id": "89",
-    "nombre": "Real Sociedad",
-    "abrev": "RSO",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-    "favorito": true
-   },
-   "estadio": "Spotify Camp Nou",
-   "tv": [
-    "ESPN Deportes",
-    "ESPN+"
-   ],
-   "estado": "STATUS_SECOND_HALF",
-   "estado_texto": "51'"
-  },
   {
    "id": "esp.1-401882764",
    "liga": "esp.1",
@@ -292,7 +264,7 @@
     "ESPN+"
    ],
    "estado": "STATUS_SCHEDULED",
-   "estado_texto": "1/10 - 8:00 AM EST"
+   "estado_texto": "Scheduled"
   },
   {
    "id": "esp.1-401882740",
@@ -319,7 +291,7 @@
     "ESPN+"
    ],
    "estado": "STATUS_SCHEDULED",
-   "estado_texto": "1/10 - 3:00 PM EST"
+   "estado_texto": "Scheduled"
   },
   {
    "id": "esp.1-401882733",
