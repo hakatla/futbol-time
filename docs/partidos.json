@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T15:21:27Z",
+ "actualizado": "2026-12-21T23:01:23Z",
  "zona_horaria": "America/Santo_Domingo",
  "competiciones": [
   {
@@ -69,6 +69,7 @@
    },
    "estadio": "Reale Arena",
    "tv": [
+    "ESPN Deportes",
     "ESPN+"
    ],
    "estado": "STATUS_SCHEDULED",
@@ -151,6 +152,7 @@
    },
    "estadio": "Riyadh Air Metropolitano",
    "tv": [
+    "ESPN Deportes",
     "ESPN+"
    ],
    "estado": "STATUS_SCHEDULED",
