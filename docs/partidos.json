@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T15:53:09Z",
+ "actualizado": "2026-12-22T21:28:09Z",
  "zona_horaria": "America/Santo_Domingo",
  "competiciones": [
   {
@@ -994,6 +994,33 @@
    ],
    "estado": "STATUS_SCHEDULED",
    "estado_texto": "2/19 - 8:00 PM EST"
+  },
+  {
+   "id": "usa.1-401932554",
+   "liga": "usa.1",
+   "liga_nombre": "MLS",
+   "color": "#E31B23",
+   "inicio": "2027-02-20T18:00:00Z",
+   "local": {
+    "id": "10739",
+    "nombre": "Philadelphia Union",
+    "abrev": "PHI",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/10739.png",
+    "favorito": false
+   },
+   "visitante": {
+    "id": "182",
+    "nombre": "Chicago Fire",
+    "abrev": "CHI",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/182.png",
+    "favorito": true
+   },
+   "estadio": "",
+   "tv": [
+    "Apple TV"
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_texto": "2/20 - 1:00 PM EST"
   }
  ]
 }
