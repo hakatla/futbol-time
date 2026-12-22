@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T23:01:23Z",
+ "actualizado": "2026-12-22T06:43:49Z",
  "zona_horaria": "America/Santo_Domingo",
  "competiciones": [
   {
@@ -967,6 +967,33 @@
    ],
    "estado": "STATUS_SCHEDULED",
    "estado_texto": "TBD"
+  },
+  {
+   "id": "usa.1-401932555",
+   "liga": "usa.1",
+   "liga_nombre": "MLS",
+   "color": "#E31B23",
+   "inicio": "2027-02-20T01:00:00Z",
+   "local": {
+    "id": "20232",
+    "nombre": "Inter Miami",
+    "abrev": "MIA",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/20232.png",
+    "favorito": true
+   },
+   "visitante": {
+    "id": "18267",
+    "nombre": "FC Cincinnati",
+    "abrev": "CIN",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/18267.png",
+    "favorito": false
+   },
+   "estadio": "",
+   "tv": [
+    "Apple TV"
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_texto": "2/19 - 8:00 PM EST"
   }
  ]
 }
