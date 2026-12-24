@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-23T18:59:25Z",
+ "actualizado": "2026-12-24T00:21:54Z",
  "zona_horaria": "America/Santo_Domingo",
  "competiciones": [
   {
@@ -1021,6 +1021,141 @@
    ],
    "estado": "STATUS_SCHEDULED",
    "estado_texto": "2/20 - 1:00 PM EST"
+  },
+  {
+   "id": "esp.1-401882681",
+   "liga": "esp.1",
+   "liga_nombre": "LaLiga",
+   "color": "#FF9F1C",
+   "inicio": "2027-02-21T20:00:00Z",
+   "local": {
+    "id": "83",
+    "nombre": "Barcelona",
+    "abrev": "BAR",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+    "favorito": true
+   },
+   "visitante": {
+    "id": "1538",
+    "nombre": "Levante",
+    "abrev": "LEV",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+    "favorito": false
+   },
+   "estadio": "Spotify Camp Nou",
+   "tv": [
+    "ESPN+"
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_texto": "TBD"
+  },
+  {
+   "id": "esp.1-401882678",
+   "liga": "esp.1",
+   "liga_nombre": "LaLiga",
+   "color": "#FF9F1C",
+   "inicio": "2027-02-21T20:00:00Z",
+   "local": {
+    "id": "243",
+    "nombre": "Sevilla",
+    "abrev": "SEV",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/243.png",
+    "favorito": false
+   },
+   "visitante": {
+    "id": "86",
+    "nombre": "Real Madrid",
+    "abrev": "RMA",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+    "favorito": true
+   },
+   "estadio": "Ramón Sánchez Pizjuán Stadium",
+   "tv": [
+    "ESPN+"
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_texto": "TBD"
+  },
+  {
+   "id": "esp.1-401882683",
+   "liga": "esp.1",
+   "liga_nombre": "LaLiga",
+   "color": "#FF9F1C",
+   "inicio": "2027-02-21T20:00:00Z",
+   "local": {
+    "id": "90",
+    "nombre": "Deportivo",
+    "abrev": "DEP",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+    "favorito": false
+   },
+   "visitante": {
+    "id": "89",
+    "nombre": "Real Sociedad",
+    "abrev": "RSO",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+    "favorito": true
+   },
+   "estadio": "Riazor",
+   "tv": [
+    "ESPN+"
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_texto": "TBD"
+  },
+  {
+   "id": "esp.1-401882684",
+   "liga": "esp.1",
+   "liga_nombre": "LaLiga",
+   "color": "#FF9F1C",
+   "inicio": "2027-02-21T20:00:00Z",
+   "local": {
+    "id": "1068",
+    "nombre": "Atlético de Madrid",
+    "abrev": "ATM",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+    "favorito": true
+   },
+   "visitante": {
+    "id": "3751",
+    "nombre": "Elche",
+    "abrev": "ELC",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+    "favorito": false
+   },
+   "estadio": "Riyadh Air Metropolitano",
+   "tv": [
+    "ESPN+"
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_texto": "TBD"
+  },
+  {
+   "id": "usa.1-401932542",
+   "liga": "usa.1",
+   "liga_nombre": "MLS",
+   "color": "#E31B23",
+   "inicio": "2027-02-22T00:00:00Z",
+   "local": {
+    "id": "18966",
+    "nombre": "LAFC",
+    "abrev": "LAFC",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/18966.png",
+    "favorito": true
+   },
+   "visitante": {
+    "id": "22529",
+    "nombre": "San Diego FC",
+    "abrev": "SD",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/22529.png",
+    "favorito": false
+   },
+   "estadio": "",
+   "tv": [
+    "Apple TV"
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_texto": "2/21 - 7:00 PM EST"
   }
  ]
 }
