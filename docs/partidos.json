@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T23:40:26Z",
+ "actualizado": "2026-12-27T05:45:21Z",
  "zona_horaria": "America/Santo_Domingo",
  "competiciones": [
   {
@@ -240,6 +240,33 @@
    "estado_texto": "Scheduled"
   },
   {
+   "id": "esp.1-401882736",
+   "liga": "esp.1",
+   "liga_nombre": "LaLiga",
+   "color": "#FF9F1C",
+   "inicio": "2027-01-17T20:00:00Z",
+   "local": {
+    "id": "1068",
+    "nombre": "Atlético de Madrid",
+    "abrev": "ATM",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+    "favorito": true
+   },
+   "visitante": {
+    "id": "89",
+    "nombre": "Real Sociedad",
+    "abrev": "RSO",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+    "favorito": true
+   },
+   "estadio": "Riyadh Air Metropolitano",
+   "tv": [
+    "ESPN+"
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_texto": "TBD"
+  },
+  {
    "id": "esp.1-401882733",
    "liga": "esp.1",
    "liga_nombre": "LaLiga",
@@ -287,33 +314,6 @@
     "favorito": true
    },
    "estadio": "La Rosaleda",
-   "tv": [
-    "ESPN+"
-   ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_texto": "TBD"
-  },
-  {
-   "id": "esp.1-401882736",
-   "liga": "esp.1",
-   "liga_nombre": "LaLiga",
-   "color": "#FF9F1C",
-   "inicio": "2027-01-17T20:00:00Z",
-   "local": {
-    "id": "1068",
-    "nombre": "Atlético de Madrid",
-    "abrev": "ATM",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
-    "favorito": true
-   },
-   "visitante": {
-    "id": "89",
-    "nombre": "Real Sociedad",
-    "abrev": "RSO",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
-    "favorito": true
-   },
-   "estadio": "Riyadh Air Metropolitano",
    "tv": [
     "ESPN+"
    ],
