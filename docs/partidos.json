@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T06:33:12Z",
+ "actualizado": "2026-12-28T19:01:06Z",
  "zona_horaria": "America/Santo_Domingo",
  "competiciones": [
   {
@@ -69,7 +69,6 @@
    },
    "estadio": "Reale Arena",
    "tv": [
-    "ESPN Deportes",
     "ESPN+"
    ],
    "estado": "STATUS_SCHEDULED",
@@ -97,6 +96,7 @@
    },
    "estadio": "RCDE Stadium",
    "tv": [
+    "ESPN Deportes",
     "ESPN+"
    ],
    "estado": "STATUS_SCHEDULED",
@@ -234,6 +234,7 @@
    },
    "estadio": "El Sadar",
    "tv": [
+    "ESPN Deportes",
     "ESPN+"
    ],
    "estado": "STATUS_SCHEDULED",
