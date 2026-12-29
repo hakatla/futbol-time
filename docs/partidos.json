@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T19:01:06Z",
+ "actualizado": "2026-12-29T02:57:39Z",
  "zona_horaria": "America/Santo_Domingo",
  "competiciones": [
   {
@@ -346,7 +346,7 @@
     "Paramount+"
    ],
    "estado": "STATUS_SCHEDULED",
-   "estado_texto": "1/19 - 3:00 PM EST"
+   "estado_texto": "Scheduled"
   },
   {
    "id": "uefa.champions-401915273",
