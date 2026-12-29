@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T12:33:26Z",
+ "actualizado": "2026-12-29T21:12:33Z",
  "zona_horaria": "America/Santo_Domingo",
  "competiciones": [
   {
@@ -245,7 +245,7 @@
    "liga": "esp.1",
    "liga_nombre": "LaLiga",
    "color": "#FF9F1C",
-   "inicio": "2027-01-17T20:00:00Z",
+   "inicio": "2027-01-16T15:15:00Z",
    "local": {
     "id": "1068",
     "nombre": "Atlético de Madrid",
@@ -265,41 +265,14 @@
     "ESPN+"
    ],
    "estado": "STATUS_SCHEDULED",
-   "estado_texto": "TBD"
-  },
-  {
-   "id": "esp.1-401882733",
-   "liga": "esp.1",
-   "liga_nombre": "LaLiga",
-   "color": "#FF9F1C",
-   "inicio": "2027-01-17T20:00:00Z",
-   "local": {
-    "id": "83",
-    "nombre": "Barcelona",
-    "abrev": "BAR",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-    "favorito": true
-   },
-   "visitante": {
-    "id": "3751",
-    "nombre": "Elche",
-    "abrev": "ELC",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
-    "favorito": false
-   },
-   "estadio": "Spotify Camp Nou",
-   "tv": [
-    "ESPN+"
-   ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_texto": "TBD"
+   "estado_texto": "Scheduled"
   },
   {
    "id": "esp.1-401882730",
    "liga": "esp.1",
    "liga_nombre": "LaLiga",
    "color": "#FF9F1C",
-   "inicio": "2027-01-17T20:00:00Z",
+   "inicio": "2027-01-16T20:00:00Z",
    "local": {
     "id": "99",
     "nombre": "Málaga",
@@ -319,7 +292,34 @@
     "ESPN+"
    ],
    "estado": "STATUS_SCHEDULED",
-   "estado_texto": "TBD"
+   "estado_texto": "Scheduled"
+  },
+  {
+   "id": "esp.1-401882733",
+   "liga": "esp.1",
+   "liga_nombre": "LaLiga",
+   "color": "#FF9F1C",
+   "inicio": "2027-01-17T15:15:00Z",
+   "local": {
+    "id": "83",
+    "nombre": "Barcelona",
+    "abrev": "BAR",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+    "favorito": true
+   },
+   "visitante": {
+    "id": "3751",
+    "nombre": "Elche",
+    "abrev": "ELC",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+    "favorito": false
+   },
+   "estadio": "Spotify Camp Nou",
+   "tv": [
+    "ESPN+"
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_texto": "Scheduled"
   },
   {
    "id": "uefa.champions-401915280",
@@ -1157,6 +1157,33 @@
    ],
    "estado": "STATUS_SCHEDULED",
    "estado_texto": "2/21 - 7:00 PM EST"
+  },
+  {
+   "id": "usa.1-401932536",
+   "liga": "usa.1",
+   "liga_nombre": "MLS",
+   "color": "#E31B23",
+   "inicio": "2027-02-27T20:00:00Z",
+   "local": {
+    "id": "182",
+    "nombre": "Chicago Fire",
+    "abrev": "CHI",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/182.png",
+    "favorito": true
+   },
+   "visitante": {
+    "id": "12011",
+    "nombre": "Orlando City SC",
+    "abrev": "ORL",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/12011.png",
+    "favorito": false
+   },
+   "estadio": "",
+   "tv": [
+    "Apple TV"
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_texto": "2/27 - 3:00 PM EST"
   }
  ]
 }
