@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T21:12:33Z",
+ "actualizado": "2026-12-30T02:41:47Z",
  "zona_horaria": "America/Santo_Domingo",
  "competiciones": [
   {
@@ -373,34 +373,7 @@
     "Paramount+"
    ],
    "estado": "STATUS_SCHEDULED",
-   "estado_texto": "1/20 - 3:00 PM EST"
-  },
-  {
-   "id": "uefa.champions-401915356",
-   "liga": "uefa.champions",
-   "liga_nombre": "Champions League",
-   "color": "#3B5BFF",
-   "inicio": "2027-01-20T20:00:00Z",
-   "local": {
-    "id": "2250",
-    "nombre": "Sporting CP",
-    "abrev": "SCP",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
-    "favorito": false
-   },
-   "visitante": {
-    "id": "83",
-    "nombre": "Barcelona",
-    "abrev": "BAR",
-    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
-    "favorito": true
-   },
-   "estadio": "Estádio José Alvalade",
-   "tv": [
-    "Paramount+"
-   ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_texto": "1/20 - 3:00 PM EST"
+   "estado_texto": "Scheduled"
   },
   {
    "id": "uefa.champions-401915274",
@@ -427,7 +400,7 @@
     "Paramount+"
    ],
    "estado": "STATUS_SCHEDULED",
-   "estado_texto": "1/20 - 3:00 PM EST"
+   "estado_texto": "Scheduled"
   },
   {
    "id": "uefa.champions-401915357",
@@ -454,7 +427,7 @@
     "Paramount+"
    ],
    "estado": "STATUS_SCHEDULED",
-   "estado_texto": "1/20 - 3:00 PM EST"
+   "estado_texto": "Scheduled"
   },
   {
    "id": "uefa.champions-401915275",
@@ -481,7 +454,34 @@
     "Paramount+"
    ],
    "estado": "STATUS_SCHEDULED",
-   "estado_texto": "1/20 - 3:00 PM EST"
+   "estado_texto": "Scheduled"
+  },
+  {
+   "id": "uefa.champions-401915356",
+   "liga": "uefa.champions",
+   "liga_nombre": "Champions League",
+   "color": "#3B5BFF",
+   "inicio": "2027-01-20T20:00:00Z",
+   "local": {
+    "id": "2250",
+    "nombre": "Sporting CP",
+    "abrev": "SCP",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
+    "favorito": false
+   },
+   "visitante": {
+    "id": "83",
+    "nombre": "Barcelona",
+    "abrev": "BAR",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+    "favorito": true
+   },
+   "estadio": "Estádio José Alvalade",
+   "tv": [
+    "Paramount+"
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_texto": "Scheduled"
   },
   {
    "id": "esp.1-401882726",
@@ -1184,6 +1184,33 @@
    ],
    "estado": "STATUS_SCHEDULED",
    "estado_texto": "2/27 - 3:00 PM EST"
+  },
+  {
+   "id": "usa.1-401932532",
+   "liga": "usa.1",
+   "liga_nombre": "MLS",
+   "color": "#E31B23",
+   "inicio": "2027-02-27T23:00:00Z",
+   "local": {
+    "id": "18418",
+    "nombre": "Atlanta United FC",
+    "abrev": "ATL",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/18418.png",
+    "favorito": false
+   },
+   "visitante": {
+    "id": "20232",
+    "nombre": "Inter Miami",
+    "abrev": "MIA",
+    "escudo": "https://a.espncdn.com/i/teamlogos/soccer/500/20232.png",
+    "favorito": true
+   },
+   "estadio": "",
+   "tv": [
+    "Apple TV"
+   ],
+   "estado": "STATUS_SCHEDULED",
+   "estado_texto": "2/27 - 6:00 PM EST"
   }
  ]
 }
