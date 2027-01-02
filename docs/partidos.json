@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T06:15:27Z",
+ "actualizado": "2027-01-02T13:50:51Z",
  "zona_horaria": "America/Santo_Domingo",
  "competiciones": [
   {
@@ -44,8 +44,8 @@
     "ESPN Deportes",
     "ESPN+"
    ],
-   "estado": "STATUS_SCHEDULED",
-   "estado_texto": "Scheduled"
+   "estado": "STATUS_HALFTIME",
+   "estado_texto": "HT"
   },
   {
    "id": "esp.1-401882748",
